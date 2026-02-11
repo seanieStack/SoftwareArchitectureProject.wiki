@@ -79,6 +79,11 @@
   * Admin (librarian) dashboard
   * Form validation
 
+### Contributions
+* 
+* 
+* 
+
 
 ## Shared Responsibilities
 * Code reviews
