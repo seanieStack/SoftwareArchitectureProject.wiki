@@ -5,6 +5,6 @@ A digital library system that allows students and staff to browse, borrow, and m
 ### Team Members
 
 - Seanie Stack (22374302)
-- Adam Herron ()
+- Adam Herron (22362029)
 - Leonardo ()
 - Ugo ()
