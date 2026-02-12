@@ -56,7 +56,7 @@
 * 
 * 
 
-## {name} - Frontend Lead
+## Adam Herron (22362029) - Frontend Lead
 ### Responsibilities
 * Architecture
   * Folder structure
