@@ -6,5 +6,5 @@ A digital library system that allows students and staff to browse, borrow, and m
 
 - Seanie Stack (22374302)
 - Adam Herron (22362029)
-- Leonardo ()
+- Leonardo (22353046)
 - Ugo ()
