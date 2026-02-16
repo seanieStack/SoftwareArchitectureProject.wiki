@@ -6,7 +6,9 @@ Administrators will use the system to manage the library by adding, updating, de
 
 The E-library will combine all of these services to streamline the workflow & logging of the library's existing services.
 
-** Workflow Example (Student)
+
+
+* Workflow Example (Student)
 
 A student logs into the system searching for a textbook before an exam period. They search for the book using filters such as title , author or category to find the textbook they want.If the book is available the student can borrow it and the system 
 - Display available copies 
