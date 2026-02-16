@@ -14,7 +14,7 @@ Admins: Full system access including book management
 
 2. Book Management (Admin Only)
 
-- Admins can add new books with title, author, ISBN, category, and quantity
+- Admins can add new books with title, author, category, quantity, etc.
 - Admins can edit existing book information
 - Admins can delete books from the catalog
 - Admins can organize books into categories
@@ -35,7 +35,7 @@ Admins: Full system access including book management
 - Users can return borrowed books
 - System automatically assigns due dates based on user role
 - System calculates overdue fines 
-- System prevents borrowing when user has fines exceeding €20
+- System prevents borrowing when user has fines exceeding a certain limit
 - System maintains a log of all borrowing transactions
 
 5. Notifications
