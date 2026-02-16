@@ -37,9 +37,12 @@
 * Work with backend developer 2 to design the database schema
 
 ### Contributions
-* 
-* 
-* 
+* Github Creation
+* Wiki Creation
+- Frontend intal creation
+- Core service creation
+- Support service creation
+- API Gateway creation
 
 ## Leonardo Ilascu (22353046) - Backend Support Service Developer
 ### Responsibilities
