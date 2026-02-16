@@ -1,6 +1,6 @@
 # Team Organization And Roles
 
-## {name} - Project Lead & DevOps
+## Mark Callan (22363246) - Project Lead & DevOps
 ### Responsibilities
 * Project Planning
 * Git workflow management
