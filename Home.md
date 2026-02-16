@@ -6,7 +6,7 @@ A digital library system that allows students and staff to browse, borrow, and m
 
 - Seanie Stack (22374302)
 - Adam Herron (22362029)
-- Leonardo (22353046)
-- Ugo ()
-- Mark (22363246)
-- Jason (22342516)
+- Leonardo Ilascu (22353046)
+- Ugo Egbokwu (22359974)
+- Mark Callan (22363246)
+- Jason Cushen(22342516)
