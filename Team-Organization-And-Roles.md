@@ -59,7 +59,7 @@
 * 
 * 
 
-## Adam Herron (22362029) - Frontend Lead
+## Adam Herron (22362029) & Jason Cushen (22342516) - Front-End Leads
 ### Responsibilities
 * Architecture
   * Folder structure
