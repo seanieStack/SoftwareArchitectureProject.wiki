@@ -87,6 +87,27 @@
 * 
 * 
 
+##Ugochukwu Egbokwu (22359974) — Backend Integration & Database Engineer
+###Responsibilities
+*Message Broker & Async Communication
+*Configure and set up Message Broker (RabbitMQ/Kafka)
+*Implement publish/subscribe pattern between Borrowing Service and Notification Service
+*Handle asynchronous event flow (e.g. borrow-created, book-overdue events)
+
+###Database Design & Management
+*Design the full database schema for both Core DB and Support DB (PostgreSQL)
+*Define all JPA entity relationships (One-to-Many, Many-to-Many)
+​*Implement proper entity mappings across both services
+*Work with Seanie (Core) and Leonardo (Support) to align schemas across services
+*Database indexing and query optimisation for search/filter features
+###Error Handling & Data Integrity
+*Implement global exception handling (@ControllerAdvice) for standardised JSON error responses
+​*Bean Validation on DTOs (@NotNull, @Size, @Email) across services
+
+###Why This Works Well
+The database role spans both services — you become the person both backend developers rely on for schema decisions, which gives you natural involvement across the whole backend
+Message Broker is a standalone, well-scoped piece that's clearly unowned right now
+Both are explicitly required by the assignment spec, so your contributions are directly assessable by the lecturer
 
 ## Shared Responsibilities
 * Code reviews
